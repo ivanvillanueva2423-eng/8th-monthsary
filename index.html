@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our 8 Months Anniversary</title>
+    <style>
+        :root {
+            --primary-pink: #ff4d6d;
+            --soft-pink: #ff8fa3;
+            --bg-color: #fff0f3;
+        }
+
+        body { 
+            background: var(--bg-color); 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            text-align: center; 
+            margin: 0; 
+            color: #444; 
+            overflow-x: hidden;
+        }
+
+        .page { 
+            display: none; 
+            padding: 40px 20px; 
+            min-height: 100vh; 
+            box-sizing: border-box;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .active { 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card { 
+            background: white; 
+            padding: 30px; 
+            border-radius: 20px; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08); 
+            max-width: 450px; 
+            width: 90%; 
+            margin: 0 auto; 
+        }
+
+        h1 { color: var(--primary-pink); margin-top: 0; font-size: 24px; }
+
+        .btn { 
+            background: var(--primary-pink); 
+            color: white; 
+            border: none; 
+            padding: 15px 35px; 
+            border-radius: 50px; 
+            font-size: 18px; 
+            font-weight: bold;
+            cursor: pointer; 
+            margin-top: 20px;
+            transition: transform 0.2s;
+            box-shadow: 0 4px 15px rgba(255, 77, 109, 0.3);
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover { transform: scale(1.05); }
+
+        .scroll-box {
+            max-height: 350px;
+            overflow-y: auto;
+            text-align: left;
+            padding: 15px;
+            border: 2px solid var(--bg-color);
+            border-radius: 15px;
+            margin: 20px 0;
+            background: #fffafa;
+            scrollbar-width: thin;
+        }
+
+        .envelope-container {
+            position: relative; width: 250px; height: 150px;
+            background: var(--soft-pink); margin: 40px auto;
+            border-radius: 0 0 10px 10px; cursor: pointer;
+            display: flex; align-items: center; justify-content: center;
+        }
+
+        .envelope-container::before {
+            content: ""; position: absolute; top: 0; left: 0;
+            border-left: 125px solid transparent; border-right: 125px solid transparent;
+            border-top: 90px solid var(--primary-pink); z-index: 2;
+        }
+
+        .heart-icon { font-size: 50px; color: white; z-index: 3; position: relative; }
+
+        /* Permanent Photo Gallery Grid */
+        .photo-gallery { 
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 15px; 
+            margin-top: 20px;
+        }
+
+        .photo-gallery img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 3px solid #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        ul { list-style-type: none; padding: 0; line-height: 1.6; color: #555; }
+        li { margin-bottom: 12px; border-bottom: 1px solid #ffe5ec; padding-bottom: 8px; font-size: 15px; }
+        li b { color: var(--primary-pink); }
+
+        .bouquet-frame {
+            width: 100%; height: 400px; border-radius: 15px;
+            overflow: hidden; border: 2px solid var(--soft-pink); margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="p1" class="page active">
+        <h1>For My Favorite Person and my sweet babyyy girl...</h1>
+        <div class="envelope-container" onclick="showPage('p2')">
+            <div class="heart-icon">❤</div>
+        </div>
+        <p style="color: #888;">Tap to open</p>
+    </div>
+
+    <div id="p2" class="page">
+        <div class="card">
+            <h1>Dear Love,</h1>
+            <p>HAPPY 8TH MONTHS BABYYY!!!! 8 MONTHS OF UNFORGETTABLE MEMORIES, COUNTLESS LAUGHS WE SHARED TOGETHER, OUR FIGHTS AND LAMBINGS, THE HIGHS AND THE LOWS IN OUR RELATIONSHIP. I AM SO PROUD OF US TALAGA LOVE, 8 MONTHS NOW AND MANY MORE TO COME!!!!</p>
+            <button class="btn" onclick="showPage('p3')">Our Memories →</button>
+        </div>
+    </div>
+
+    <div id="p3" class="page">
+        <div class="card">
+            <h1>Our Memories</h1>
+            <p>Looking back at us... ❤️</p>
+            
+            <div class="photo-gallery">
+                <img src="1.JPG" alt="Memory 1">
+                <img src="2.JPG" alt="Memory 2">
+                <img src="3.JPG" alt="Memory 3">
+                <img src="4.JPG" alt="Memory 4">
+                <img src="5.JPG" alt="Memory 5">
+                <img src="6.JPG" alt="Memory 6">
+            </div>
+
+            <button class="btn" onclick="showPage('p4')">Continue →</button>
+        </div>
+    </div>
+
+    <div id="p4" class="page">
+        <div class="card">
+            <h1>100 Reasons Why I LOVE MY BABY FIONA</h1>
+            <div class="scroll-box">
+                <ul>
+                    <li><b>1.</b> Your laugh is the melody that softens my hardest days.</li>
+                    <li><b>2.</b> Your kindness is a light that guides everyone.</li>
+                    <li><b>3.</b> You listen with your heart.</li>
+                    <li><b>4.</b> You believe in my dreams.</li>
+                    <li><b>5.</b> Your eyes sparkle like stars.</li>
+                    <li><b>6.</b> Your resilience is my anchor.</li>
+                    <li><b>7.</b> You turn mundane moments into gold.</li>
+                    <li><b>8.</b> My heart recognized yours instantly.</li>
+                    <li><b>9.</b> Your grace makes the world gentler.</li>
+                    <li><b>10.</b> Your presence is my quiet peace.</li>
+                    <li><b>11.</b> You chase away the winter chill.</li>
+                    <li><b>12.</b> Your touch feels like coming home.</li>
+                    <li><b>13.</b> You make me a better person.</li>
+                    <li><b>14.</b> You see beauty in the smallest things.</li>
+                    <li><b>15.</b> Your comfort in our silence.</li>
+                    <li><b>16.</b> Your masterclass in compassion.</li>
+                    <li><b>17.</b> You organize my chaotic thoughts.</li>
+                    <li><b>18.</b> Your endless patience.</li>
+                    <li><b>19.</b> Your wild and beautiful spirit.</li>
+                    <li><b>20.</b> You reflect the best in me.</li>
+                    <li><b>21.</b> Your hand in mine is a promise.</li>
+                    <li><b>22.</b> Your mind keeps me awake and inspired.</li>
+                    <li><b>23.</b> You love my constellations of flaws.</li>
+                    <li><b>24.</b> Your courage in uncertainty.</li>
+                    <li><b>25.</b> You are my heart’s favorite song.</li>
+                    <li><b>26.</b> Your curiosity makes life an adventure.</li>
+                    <li><b>27.</b> You make strangers feel like friends.</li>
+                    <li><b>28.</b> You are my break in the clouds.</li>
+                    <li><b>29.</b> The way you say my name.</li>
+                    <li><b>30.</b> Your bridge of forgiveness.</li>
+                    <li><b>31.</b> You are my secret keeper.</li>
+                    <li><b>32.</b> Your love is my safest place.</li>
+                    <li><b>33.</b> Your look heals old wounds.</li>
+                    <li><b>34.</b> Your artistic soul.</li>
+                    <li><b>35.</b> You make sacrifice look easy.</li>
+                    <li><b>36.</b> Your light in the shadows.</li>
+                    <li><b>37.</b> Our endless conversations.</li>
+                    <li><b>38.</b> Your humble confidence.</li>
+                    <li><b>39.</b> You are my sense of purpose.</li>
+                    <li><b>40.</b> You smell like comfort.</li>
+                    <li>41. You hum beneath my thoughts.</li>
+                    <li>42. You reach for stars with me.</li>
+                    <li>43. Your masterpiece of grace.</li>
+                    <li>44. You know when I’m hurting.</li>
+                    <li>45. Your unshakeable loyalty.</li>
+                    <li>46. You make time a gift.</li>
+                    <li>47. My soft landing.</li>
+                    <li>48. Your sunrise smile.</li>
+                    <li>49. Your beautiful serenity.</li>
+                    <li>50. You make life extraordinary.</li>
+                    <li>51. Your sanctuary voice.</li>
+                    <li>52. Your quiet dignity.</li>
+                    <li>53. You see my potential.</li>
+                    <li>54. Your infectious joy.</li>
+                    <li>55. Your grace under pressure.</li>
+                    <li>56. Your compass of integrity.</li>
+                    <li>57. You make my soul light.</li>
+                    <li>58. Your powerful dedication.</li>
+                    <li>59. You were my missing piece.</li>
+                    <li>60. Your warrior heart for others.</li>
+                    <li>61. Exploring your mind.</li>
+                    <li>62. You make life feel light.</li>
+                    <li>63. You are my horizon.</li>
+                    <li>64. Your legacy of kindness.</li>
+                    <li>65. You encourage my growth.</li>
+                    <li>66. You are living poetry.</li>
+                    <li>67. You help my dreams bloom.</li>
+                    <li>68. Your wisdom beyond years.</li>
+                    <li>69. You make me brave.</li>
+                    <li>70. Your endearing quirks.</li>
+                    <li>71. Your steady beat.</li>
+                    <li>72. You are a bridge between hearts.</li>
+                    <li>73. Calm in my internal storm.</li>
+                    <li>74. Your trust is my honor.</li>
+                    <li>75. You turn mistakes into growth.</li>
+                    <li>76. You fill the room with grace.</li>
+                    <li>77. You are my life's witness.</li>
+                    <li>78. Your strength in loving deeply.</li>
+                    <li>79. You make every day new.</li>
+                    <li>80. Your undimming flame.</li>
+                    <li>81. You turn a house into a home.</li>
+                    <li>82. You challenge me to be softer.</li>
+                    <li>83. You make me believe in forever.</li>
+                    <li>84. The story in your eyes.</li>
+                    <li>85. Your steady resolve.</li>
+                    <li>86. Partner in laughter and tears.</li>
+                    <li>87. Pillow for my restless head.</li>
+                    <li>88. Finding joy in hard tasks.</li>
+                    <li>89. Sanctuary of patience.</li>
+                    <li>90. Your heart is an open book.</li>
+                    <li>91. You bring out the best in all.</li>
+                    <li>92. I am exactly where I belong.</li>
+                    <li>93. Comfortable silence.</li>
+                    <li>94. Warmth of my universe.</li>
+                    <li>95. Wind beneath my wings.</li>
+                    <li>96. My legacy of love.</li>
+                    <li>97. A song worth singing.</li>
+                    <li>98. My greatest adventure.</li>
+                    <li>99. You guide me back to myself.</li>
+                    <li>100. Simply because you are <b>you</b>.</li>
+                </ul>
+            </div>
+            <button class="btn" onclick="showPage('p5')">The Surprise →</button>
+        </div>
+    </div>
+
+    <div id="p5" class="page">
+        <div class="card">
+            <h1>8 Months & Counting!</h1>
+            <div style="font-size: 60px; margin: 20px 0;">❤️✨</div>
+            <p>I have one more surprise for you on the final page...</p>
+            <button class="btn" onclick="showPage('p6')">Open Your Gift 💐</button>
+        </div>
+    </div>
+
+    <div id="p6" class="page">
+        <div class="card" style="max-width: 500px;">
+            <h1>A Bouquet For You</h1>
+            <div class="bouquet-frame">
+                <iframe src="https://digibouquet.org/bouquet/d251814b38ca" style="width: 100%; height: 100%; border: none;"></iframe>
+            </div>
+            <button class="btn" onclick="showPage('p1')">Back to Start</button>
+        </div>
+    </div>
+
+    <script>
+        function showPage(pId) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.getElementById(pId).classList.add('active');
+            window.scrollTo(0, 0);
+        }
+    </script>
+</body>
+</html>
